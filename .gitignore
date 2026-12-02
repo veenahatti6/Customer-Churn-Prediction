@@ -1,0 +1,9 @@
+.venv/
+venv/
+tensorflow_env/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+logs/
+.env
+*.pyc
